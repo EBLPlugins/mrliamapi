@@ -4,7 +4,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>net.mrliam2614.mrliamapi</groupId>
+        <groupId>it.eblcraft.mrliamapi</groupId>
         <artifactId>mrliamapi</artifactId>
         <version>1.0</version>
     </parent>
@@ -12,6 +12,7 @@
     <artifactId>spigot</artifactId>
 
     <properties>
+        <ebl.maven.api>true</ebl.maven.api>
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -23,7 +24,7 @@
         </repository>
         <repository>
             <id>authlib</id>
-            <url>https://papermc.io/repo/repository/maven-releases/</url>
+            <url>https://libraries.minecraft.net/</url>
         </repository>
     </repositories>
 
@@ -41,7 +42,7 @@
             <scope>provided</scope>
         </dependency>
         <dependency>
-            <groupId>net.mrliam2614.mrliamapi</groupId>
+            <groupId>it.eblcraft.mrliamapi</groupId>
             <artifactId>commons</artifactId>
             <version>1.0</version>
             <scope>compile</scope>
